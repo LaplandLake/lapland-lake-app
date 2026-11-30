@@ -10,6 +10,14 @@ Last updated: 2026-10-05. These are notes from working with the owner's team, so
 - `main` is protected (2026-10-15, GitHub Settings → Rules → Rulesets → "Protect main"): nobody can delete it or force-push (rewrite its history). Pull requests are NOT required, on purpose: the trail report bot in `.github/workflows/site.yml` saves straight to `main`, and requiring pull requests would block it. Open question: confirm the bot still saves fine the next time the trail report changes.
 - Live app: https://laplandlake.github.io/lapland-lake-app/ (GitHub user renamed from Tssngs75 to LaplandLake on 2026-10-05; old address no longer works).
 
+## Supply Manager: drinks loaded (2026-11-30)
+- Todd gave a list of 29 drinks to load as data, no app change. Backup first: Drive "Lapland Lake Supply Manager Data - backup 2026-11-30 before drinks".
+- Done: 29 rows written straight to the Sheet's `bevProducts` tab (it was empty), each with case size confirmed and Active. 8 beer/cider/wine and 3 cooler drinks from the beer distributor at 24 per case; 18 store-bought cooler drinks with the pack size as the case size (6, 8, 12, 32, 35, and 1 for the two Nesquik flavors). Supplier name is in each product's note (Admin only).
+- Types: the app only has beer, cider, wine, craft soda, other. The two Sprecher sodas are "craft soda"; water and all the store-bought drinks are "other" (Bob's pick; Todd can change it in Admin > Beverages).
+- Side effect: every Active beverage product shows on the staff "Beer / Cider / Wine" count, so that screen now lists all 29, in A-Z order.
+- OPEN: the `drinks` tab (staff Drink Cooler pick-list) is still empty. Todd wrote "put them on the list shown" with headings "Beer / Cider / Wine list" and "Drink Cooler list", but the app's list choice for a drink is "Other Supply list" or "Beer / Cider / Wine list"; there is no "Drink Cooler" choice. Asked Todd; waiting for his answer.
+- Not checked: the live app screens (not reachable from a cloud session). Todd to look at Admin > Beverages.
+
 ## Supply Manager: Housekeeping counted in two places (built 2026-11-01, waiting for Todd's wording yes and "publish")
 - Todd: Housekeeping items are kept in two places, counted by two people. Every Housekeeping item gets two boxes, "Lodge storage room" and "Housekeeping"; each saves on its own; the app adds them up.
 - Decided: a count file's single number for a Housekeeping item = the Lodge storage room only (Todd's answer "B"), so he can compare.
