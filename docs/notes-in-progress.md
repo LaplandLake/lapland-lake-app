@@ -17,6 +17,7 @@ Last updated: 2026-10-05. These are notes from working with the owner's team, so
 - Side effect: every Active beverage product shows on the staff "Beer / Cider / Wine" count, so that screen now lists all 29, in A-Z order.
 - Done: 29 rows in the `drinks` tab (the Drink Cooler pick-list), each shown to staff and linked to its beverage product. The 8 beer/cider/wine go to the "Beer / Cider / Wine list"; the other 21 go to the "Other Supply list". Todd's headings said "Drink Cooler list" for those 21, but the app has no such choice; he said to do it Bob's way (Nov 30).
 - Todd (Nov 30): he expects to be the one using the drink screens, not staff.
+- Todd confirmed (Nov 30): "Einstok Arctic Lager" is right for this season (last season's drink list had Arctic Pale Ale).
 - Still empty: the regular supplies pick-list (Admin > Requests > "Supply & drink lists").
 - Not checked: the live app screens (not reachable from a cloud session). Todd to look at Admin > Beverages.
 
