@@ -15,7 +15,9 @@ Last updated: 2026-10-05. These are notes from working with the owner's team, so
 - Done: 29 rows written straight to the Sheet's `bevProducts` tab (it was empty), each with case size confirmed and Active. 8 beer/cider/wine and 3 cooler drinks from the beer distributor at 24 per case; 18 store-bought cooler drinks with the pack size as the case size (6, 8, 12, 32, 35, and 1 for the two Nesquik flavors). Supplier name is in each product's note (Admin only).
 - Types: the app only has beer, cider, wine, craft soda, other. The two Sprecher sodas are "craft soda"; water and all the store-bought drinks are "other" (Bob's pick; Todd can change it in Admin > Beverages).
 - Side effect: every Active beverage product shows on the staff "Beer / Cider / Wine" count, so that screen now lists all 29, in A-Z order.
-- OPEN: the `drinks` tab (staff Drink Cooler pick-list) is still empty. Todd wrote "put them on the list shown" with headings "Beer / Cider / Wine list" and "Drink Cooler list", but the app's list choice for a drink is "Other Supply list" or "Beer / Cider / Wine list"; there is no "Drink Cooler" choice. Asked Todd; waiting for his answer.
+- Done: 29 rows in the `drinks` tab (the Drink Cooler pick-list), each shown to staff and linked to its beverage product. The 8 beer/cider/wine go to the "Beer / Cider / Wine list"; the other 21 go to the "Other Supply list". Todd's headings said "Drink Cooler list" for those 21, but the app has no such choice; he said to do it Bob's way (Nov 30).
+- Todd (Nov 30): he expects to be the one using the drink screens, not staff.
+- Still empty: the regular supplies pick-list (Admin > Requests > "Supply & drink lists").
 - Not checked: the live app screens (not reachable from a cloud session). Todd to look at Admin > Beverages.
 
 ## Supply Manager: Housekeeping counted in two places (built 2026-11-01, waiting for Todd's wording yes and "publish")
